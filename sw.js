@@ -1,7 +1,7 @@
 /* ФизМат RPG. Версия офлайн-кеша: обновлять при каждой публикации. */
 'use strict';
 const CACHE_PREFIX = 'fizmat-rpg-';
-const CACHE_NAME = CACHE_PREFIX + 'release-2026-11-22-hw-reliability-1';
+const CACHE_NAME = CACHE_PREFIX + 'release-2026-12-18-v8-hints-311';
 const INDEX = new URL('./index.html', self.registration.scope).href;
 const APP_FILES = [
   './index.html', './', './manifest.json',
